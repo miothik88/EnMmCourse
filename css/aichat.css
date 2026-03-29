@@ -1,0 +1,130 @@
+:root {
+    --glass: rgba(255, 255, 255, 0.05);
+    --neon-cyan: #00f3ff;
+    --neon-magenta: #ff00ff;
+    --border: rgba(255, 255, 255, 0.1);
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #050505;
+    color: white;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.background-blobs {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background: radial-gradient(circle at 80% 20%, rgba(255, 0, 255, 0.15), transparent 30%),
+                radial-gradient(circle at 20% 80%, rgba(0, 243, 255, 0.15), transparent 30%);
+}
+
+.chat-wrapper {
+    display: flex;
+    width: 90vw;
+    height: 85vh;
+    gap: 20px;
+}
+
+/* Sidebar Styling */
+.sidebar-glass {
+    flex: 1;
+    background: var(--glass);
+    backdrop-filter: blur(20px);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.new-chat-btn {
+    background: transparent;
+    border: 1px solid var(--neon-cyan);
+    color: var(--neon-cyan);
+    padding: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    text-shadow: 0 0 5px var(--neon-cyan);
+}
+
+/* Main Chat Panel */
+.chat-container-glass {
+    flex: 3;
+    background: var(--glass);
+    backdrop-filter: blur(25px);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.chat-box {
+    flex: 1;
+    padding: 20px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Chat Bubbles */
+.msg {
+    max-width: 70%;
+    padding: 12px 18px;
+    border-radius: 15px;
+    font-size: 0.95rem;
+}
+
+.ai-msg {
+    align-self: flex-start;
+    background: rgba(255, 0, 255, 0.1);
+    border: 1px solid var(--neon-magenta);
+    box-shadow: 0 0 10px rgba(255, 0, 255, 0.1);
+}
+
+.user-msg {
+    align-self: flex-end;
+    background: rgba(0, 243, 255, 0.1);
+    border: 1px solid var(--neon-cyan);
+    box-shadow: 0 0 10px rgba(0, 243, 255, 0.1);
+}
+
+/* Input Area */
+.input-area {
+    padding: 20px;
+    display: flex;
+    gap: 10px;
+    background: rgba(0, 0, 0, 0.3);
+}
+
+input {
+    flex: 1;
+    background: transparent;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 12px;
+    color: white;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: var(--neon-cyan);
+    box-shadow: 0 0 10px var(--neon-cyan);
+}
+
+#send-btn {
+    background: var(--neon-cyan);
+    border: none;
+    padding: 0 20px;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+}

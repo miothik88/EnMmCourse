@@ -1,0 +1,23 @@
+[
+    {
+        "title": "Present Simple Tense",
+        "category": "Tenses",
+        "duration": "15 mins",
+        "description": "Learn how to talk about daily habits and facts.",
+        "status": "done"
+    },
+    {
+        "title": "Articles: A, An, The",
+        "category": "Nouns",
+        "duration": "10 mins",
+        "description": "Master the small words that make a big difference.",
+        "status": "todo"
+    },
+    {
+        "title": "Passive Voice",
+        "category": "Advanced",
+        "duration": "25 mins",
+        "description": "Understanding formal and complex sentence structures.",
+        "status": "todo"
+    }
+]

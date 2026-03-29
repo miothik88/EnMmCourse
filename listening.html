@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Listening Mastery - Neon English</title>
+    <link rel="stylesheet" href="css/listening.css">
+</head>
+<body>
+    <div class="background-blobs"></div>
+
+    <main class="container">
+        <header>
+            <a href="index.html" class="back-link">← Home</a>
+            <h1 class="neon-text">Listening<span>Lab</span></h1>
+        </header>
+
+        <div class="player-wrapper">
+            <div class="glass-player">
+                <div class="track-info">
+                    <h2 id="track-title">Daily Conversation #1</h2>
+                    <p id="track-level">Elementary Level</p>
+                </div>
+                
+                <div class="audio-controls">
+                    <div class="progress-area">
+                        <div class="progress-bar"><div class="filler"></div></div>
+                    </div>
+                    <div class="buttons">
+                        <button class="ctrl-btn">⏮</button>
+                        <button class="play-btn" id="play-pause">▶</button>
+                        <button class="ctrl-btn">⏭</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="transcript-glass">
+                <h3>Transcript</h3>
+                <div class="transcript-content" id="transcript-box">
+                    </div>
+            </div>
+        </div>
+
+        <div class="playlist-grid" id="playlist-container">
+            </div>
+    </main>
+
+    <script src="js/listening.js"></script>
+</body>
+</html>

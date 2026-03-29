@@ -1,0 +1,9 @@
+[
+    { "title": "Grammar Course", "icon": "📚", "description": "Master English rules step-by-step.", "link": "grammar.html" },
+    { "title": "Speaking Course", "icon": "🗣️", "description": "Practice pronunciation and fluency.", "link": "speaking.html" },
+    { "title": "Listening Course", "icon": "🎧", "description": "Improve your ear with native audio.", "link": "listening.html" },
+    { "title": "Writing Course", "icon": "✍️", "description": "Essay, email, and formal writing.", "link": "writing.html" },
+    { "title": "Oxford Words 3000", "icon": "📖", "description": "The most important 3000 words.", "link": "oxford.html" },
+    { "title": "Translate En-My", "icon": "🔄", "description": "Quick translator with context.", "link": "translate.html" },
+    { "title": "AI Chat", "icon": "🤖", "description": "Chat with our AI tutor anytime.", "link": "aichat.html" }
+]

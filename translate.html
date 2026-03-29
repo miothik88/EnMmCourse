@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Translate - En-My Neon</title>
+    <link rel="stylesheet" href="css/translate.css">
+</head>
+<body>
+    <div class="background-blobs"></div>
+
+    <main class="container">
+        <header>
+            <a href="index.html" class="back-link">← Home</a>
+            <h1 class="neon-text">Smart<span>Translator</span></h1>
+        </header>
+
+        <div class="translator-box">
+            <div class="glass-panel">
+                <label>English</label>
+                <textarea id="english-input" placeholder="Type English here..."></textarea>
+            </div>
+
+            <div class="action-bar">
+                <button id="translate-btn" class="glow-btn">⇄</button>
+            </div>
+
+            <div class="glass-panel output-panel">
+                <label>Burmese (Unicode)</label>
+                <div id="myanmar-output" class="output-text">ဘာသာပြန်စာသား ဤနေရာတွင် ပေါ်လာမည်...</div>
+                <button id="copy-btn">Copy</button>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/translate.js"></script>
+</body>
+</html>

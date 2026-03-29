@@ -1,0 +1,88 @@
+:root {
+    --glass: rgba(255, 255, 255, 0.05);
+    --neon-blue: #00f3ff;
+    --neon-deep: #0066ff;
+    --border: rgba(255, 255, 255, 0.1);
+}
+
+body {
+    margin: 0;
+    background: #05080a;
+    color: white;
+    font-family: 'Inter', sans-serif;
+}
+
+.background-blobs {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background: radial-gradient(circle at 10% 90%, rgba(0, 243, 255, 0.1), transparent 40%);
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+/* Glass Audio Player */
+.glass-player {
+    background: var(--glass);
+    backdrop-filter: blur(20px);
+    border: 1px solid var(--border);
+    border-radius: 25px;
+    padding: 30px;
+    text-align: center;
+    margin-bottom: 20px;
+    box-shadow: 0 0 20px rgba(0, 243, 255, 0.1);
+}
+
+.progress-bar {
+    width: 100%;
+    height: 6px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 10px;
+    margin: 20px 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.filler {
+    width: 30%;
+    height: 100%;
+    background: var(--neon-blue);
+    box-shadow: 0 0 10px var(--neon-blue);
+}
+
+.play-btn {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: none;
+    background: var(--neon-blue);
+    color: black;
+    font-size: 1.5rem;
+    cursor: pointer;
+    box-shadow: 0 0 15px var(--neon-blue);
+}
+
+/* Transcript Area */
+.transcript-glass {
+    background: var(--glass);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 20px;
+    height: 250px;
+    overflow-y: auto;
+}
+
+.transcript-content p {
+    line-height: 1.8;
+    color: #aaa;
+    transition: 0.3s;
+}
+
+.transcript-content p.highlight {
+    color: var(--neon-blue);
+    text-shadow: 0 0 5px var(--neon-blue);
+}

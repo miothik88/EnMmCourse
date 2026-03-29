@@ -1,0 +1,12 @@
+{
+    "quickPrompts": [
+        "Explain Present Perfect",
+        "Check my grammar",
+        "Practice daily conversation",
+        "Translate a sentence"
+    ],
+    "botSettings": {
+        "name": "Zey AI",
+        "language": "English/Burmese"
+    }
+}

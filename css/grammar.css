@@ -1,0 +1,93 @@
+:root {
+    --glass: rgba(255, 255, 255, 0.05);
+    --neon-purple: #bc13fe;
+    --neon-blue: #00f3ff;
+    --border: rgba(255, 255, 255, 0.1);
+}
+
+body {
+    margin: 0;
+    background: #08050a;
+    color: white;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.background-blobs {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background: radial-gradient(circle at 50% 10%, rgba(188, 19, 254, 0.15), transparent 50%);
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Progress Bar */
+.progress-container {
+    background: var(--glass);
+    height: 10px;
+    border-radius: 5px;
+    margin: 20px 0;
+    border: 1px solid var(--border);
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 100%;
+    background: linear-gradient(90deg, var(--neon-purple), var(--neon-blue));
+    box-shadow: 0 0 15px var(--neon-blue);
+}
+
+/* Lesson Cards */
+.lesson-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.lesson-card {
+    background: var(--glass);
+    backdrop-filter: blur(15px);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 25px;
+    position: relative;
+    transition: 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    cursor: pointer;
+}
+
+.lesson-card:hover {
+    transform: translateY(-10px) scale(1.02);
+    border-color: var(--neon-purple);
+    box-shadow: 0 10px 30px rgba(188, 19, 254, 0.2);
+}
+
+.lesson-card h3 {
+    margin: 0 0 10px;
+    color: var(--neon-blue);
+}
+
+.lesson-card .meta {
+    font-size: 0.8rem;
+    color: #888;
+    margin-bottom: 15px;
+}
+
+.start-btn {
+    background: transparent;
+    border: 1px solid var(--neon-purple);
+    color: var(--neon-purple);
+    padding: 8px 20px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.lesson-card:hover .start-btn {
+    background: var(--neon-purple);
+    color: white;
+}

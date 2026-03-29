@@ -1,0 +1,100 @@
+:root {
+    --glass: rgba(255, 255, 255, 0.05);
+    --neon-pink: #ff007f;
+    --neon-violet: #9d00ff;
+    --border: rgba(255, 255, 255, 0.1);
+}
+
+body {
+    margin: 0;
+    background: #0a050d;
+    color: white;
+    font-family: 'Inter', sans-serif;
+}
+
+.background-blobs {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background: radial-gradient(circle at 90% 10%, rgba(255, 0, 127, 0.1), transparent 40%);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.editor-layout {
+    display: flex;
+    gap: 20px;
+    margin-top: 2rem;
+    height: 70vh;
+}
+
+/* Sidebar Prompts */
+.prompts-glass {
+    flex: 1;
+    background: var(--glass);
+    backdrop-filter: blur(15px);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 20px;
+}
+
+.prompts-glass li {
+    list-style: none;
+    padding: 12px;
+    margin-bottom: 10px;
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 0.9rem;
+}
+
+.prompts-glass li:hover {
+    border-color: var(--neon-pink);
+    color: var(--neon-pink);
+}
+
+/* Main Editor */
+.writing-area-glass {
+    flex: 3;
+    background: var(--glass);
+    backdrop-filter: blur(25px);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    transition: 0.5s;
+}
+
+.writing-area-glass:focus-within {
+    border-color: var(--neon-violet);
+    box-shadow: 0 0 30px rgba(157, 0, 255, 0.2);
+}
+
+#main-editor {
+    flex: 1;
+    background: transparent;
+    border: none;
+    color: #efefef;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    outline: none;
+    resize: none;
+    margin-top: 15px;
+}
+
+.glow-btn {
+    background: var(--neon-pink);
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 0 15px var(--neon-pink);
+}

@@ -1,0 +1,14 @@
+[
+    {
+        "id": 1,
+        "title": "Daily Conversation #1",
+        "level": "Beginner",
+        "audioUrl": "audio/conv1.mp3",// https://fhb.com/ry8.mp4
+        "transcript": [
+            "A: Hello! How are you today?",
+            "B: I am doing great, thank you for asking.",
+            "A: Are you ready to practice your English?",
+            "B: Yes, I have been looking forward to it all morning!"
+        ]
+    }
+]

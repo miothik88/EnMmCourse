@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Writing Lab - Neon English</title>
+    <link rel="stylesheet" href="css/writing.css">
+</head>
+<body>
+    <div class="background-blobs"></div>
+
+    <main class="container">
+        <header>
+            <a href="index.html" class="back-link">← Home</a>
+            <h1 class="neon-text">Writing<span>Lab</span></h1>
+        </header>
+
+        <div class="editor-layout">
+            <aside class="prompts-glass">
+                <h3>Daily Prompts</h3>
+                <ul id="prompt-list">
+                    </ul>
+            </aside>
+
+            <section class="writing-area-glass">
+                <div class="editor-header">
+                    <span id="topic-title">Select a topic to start...</span>
+                    <span class="word-count">Words: <span id="count">0</span></span>
+                </div>
+                <textarea id="main-editor" placeholder="Start writing your essay or story here..."></textarea>
+                <div class="editor-footer">
+                    <button id="analyze-btn" class="glow-btn">Analyze Writing</button>
+                    <button id="save-btn">Save Draft</button>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script src="js/writing.js"></script>
+</body>
+</html>
